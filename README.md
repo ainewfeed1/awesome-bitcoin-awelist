@@ -121,6 +121,7 @@
 - [Bitcoin Talk Forum](https://bitcointalk.org/) - The original Bitcoin forum founded by Satoshi Nakamoto.
 - [Telegram: Bitcoin](https://t.me/Bitcoin) - A Telegram group for Bitcoin discussions.
 - [Twitter: #Bitcoin](https://twitter.com/search?q=%23bitcoin) - Follow the latest updates and discussions on Bitcoin.
+- [Moon Catcher Wire](https://www.mooncatcherwire.com/) - Crypto news board that ranks Bitcoin and crypto stories by AI market-impact score, with a daily digest, RSS feeds and a free MCP server.
 
 ## Contribute
 
